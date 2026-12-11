@@ -5,19 +5,19 @@ window.PORTFOLIO_DATA = {
   meta: {
     zh: {
       title: "侯勤博 (Qinbo Hou) · 个人学术与工程主页",
-      description: "侯勤博 — 上海大学计算机科学与技术本科生。聚焦科学机器学习（3D 点云 CFD）、具身智能（VLA）、计算病理（WSI）、量化金融时序建模与可验证 AI 系统工程。"
+      description: "侯勤博 — 上海大学计算机科学与技术本科生。聚焦科学机器学习（3D 点云 CFD）、具身智能（VLA）、计算病理（WSI）、量化金融时序建模与 AI 应用及工作流工程。"
     },
     en: {
       title: "Qinbo Hou (侯勤博) · Research & Engineering Portfolio",
-      description: "Qinbo Hou — CS Undergraduate at Shanghai University. Researching Scientific ML (3D Point Cloud CFD), Embodied AI (VLA), Computational Pathology (WSI), Quantitative Time-Series ML, and Verifiable AI Systems."
+      description: "Qinbo Hou — CS Undergraduate at Shanghai University. Working on Scientific ML (3D Point Cloud CFD), Embodied AI (VLA), Computational Pathology (WSI), Quantitative Time-Series ML, and AI Workflow Engineering."
     }
   },
 
   nav: {
     zh: {
-      brandSub: "学术 × 量化 × AI 工程",
+      brandSub: "科研 × 量化 × AI 应用工程",
       showcase: "在线交互演示",
-      projects: "科研与工程矩阵",
+      projects: "科研与项目矩阵",
       education: "教育与技术栈",
       resumes: "简历下载",
       contact: "联系方式",
@@ -25,7 +25,7 @@ window.PORTFOLIO_DATA = {
       langBtn: "EN"
     },
     en: {
-      brandSub: "Research × Quant × AI Systems",
+      brandSub: "Research × Quant × AI Applications",
       showcase: "Live Demos",
       projects: "Research & Projects",
       education: "Education & Stack",
@@ -42,9 +42,9 @@ window.PORTFOLIO_DATA = {
       name: "侯勤博",
       nameEn: "Qinbo Hou",
       handle: "@qunamul-hou",
-      headline: "面向复杂高维数据表征、防泄漏量化建模与可验证 AI 工作流",
+      headline: "聚焦三维/多模态表征学习、金融时序建模与 AI 自动化工作流工程",
       summary:
-        "上海大学计算机科学与技术专业本科在读（大三），上海大学郁金香投资社骨干成员。我的科研与工程实践围绕一条共同主线展开：对三维物理场、多模态视觉、金融高频时序等复杂非结构化数据进行表征建模，并以严格的防泄漏统计评估与防幻觉工程护栏保障结论与系统的可靠性。",
+        "上海大学计算机科学与技术专业大三在读，上海大学郁金香投资社骨干成员。目前参与三维点云气动预测（AI4Science）、具身智能机器人（VLA）与计算病理多模态（WSI）实验室课题，同时独立开发了金融时序形态评测与前推回测项目（CryptoPatternFusion），以及基于 n8n、本地大模型与规则校验的业务自动化工作流（JewelryCRM AI / ContentFlow AI）。",
       currentFocus: [
         "近期求职：量化研究 / 量化开发实习、AI 应用与 Agent 解决方案工程实习（上海 · 可近期到岗）",
         "学术规划：2028 Fall 海外研究型硕士（Research / Thesis MS）及博士（PhD）深造准备"
@@ -80,9 +80,9 @@ window.PORTFOLIO_DATA = {
       name: "Qinbo Hou",
       nameEn: "侯勤博",
       handle: "@qunamul-hou",
-      headline: "High-Dimensional Representation Learning, Leakage-Controlled Quant ML & Verifiable AI Systems",
+      headline: "3D & Multimodal Representation, Financial Time-Series ML & AI Workflow Engineering",
       summary:
-        "Junior Computer Science undergraduate at Shanghai University and Core Member of the SHU Tulip Investment Club. My work follows a unified thread: learning structured representations across 3D physical fields, multimodal vision, and financial time series—backed by rigorous leakage-free evaluation protocols and deterministic anti-hallucination engineering guardrails.",
+        "Junior Computer Science undergraduate at Shanghai University and Core Member of the SHU Tulip Investment Club. My current work spans laboratory research in 3D point-cloud aerodynamics (AI4Science), robotic manipulation (VLA), and computational pathology (WSI), alongside independent projects in financial time-series benchmarking & walk-forward backtesting (CryptoPatternFusion) and LLM-assisted business workflow automation (JewelryCRM AI / ContentFlow AI).",
       currentFocus: [
         "Open to Internships: Quantitative Research / Quant Dev & AI Application / Agent Engineering (Shanghai · Immediate availability)",
         "Academic Horizon: Preparing for 2028 Fall Research-focused MS (Thesis) & PhD programs in CS / AI / Scientific ML / Robotics"
@@ -121,8 +121,8 @@ window.PORTFOLIO_DATA = {
       en: "Live Interactive Showcases"
     },
     sectionSubtitle: {
-      zh: "无需配置本地环境，浏览器直接体验工程工作流拓扑、实测回放与形式化证明图谱。",
-      en: "Zero-install browser experiences featuring interactive workflow topologies, benchmark replays, and formal proof graphs."
+      zh: "无需配置本地环境，浏览器直接体验工程工作流拓扑、实测回放与数论定理依赖图谱。",
+      en: "Zero-install browser experiences featuring interactive workflow topologies, benchmark replays, and theorem-dependency graphs."
     },
     items: [
       {
@@ -172,8 +172,8 @@ window.PORTFOLIO_DATA = {
 
   filters: {
     sectionTitle: {
-      zh: "科研课题、量化系统与工程实践",
-      en: "Research, Quantitative ML & Systems Engineering"
+      zh: "科研课题、量化项目与 AI 应用实践",
+      en: "Research, Quantitative ML & AI Application Projects"
     },
     sectionSubtitle: {
       zh: "严格区分「已开源实测 / 阶段完成」、「进行中课题」与「开题论证 / 早期孵化」，所有实验指标均标注数据边界。",
@@ -183,7 +183,7 @@ window.PORTFOLIO_DATA = {
       { id: "all", zh: "全部主线", en: "All Work" },
       { id: "research", zh: "科研学术", en: "Academic Research" },
       { id: "quant", zh: "量化金融", en: "Quantitative ML" },
-      { id: "ai", zh: "AI 工程与系统", en: "AI Engineering" },
+      { id: "ai", zh: "AI 应用与 Agent 工程", en: "AI Applications & Workflows" },
       { id: "venture", zh: "商业与金融实践", en: "Ventures & Leadership" }
     ]
   },
@@ -287,16 +287,16 @@ window.PORTFOLIO_DATA = {
       categories: ["ai"],
       featured: true,
       period: { zh: "2026 – 至今", en: "2026 – Present" },
-      domainTag: { zh: "AI Agent 工程 · 企业销售自动化", en: "AI Systems · Enterprise CRM Automation" },
+      domainTag: { zh: "AI 应用工程 · 销售工作流自动化", en: "AI Workflow · CRM Automation" },
       statusType: "completed",
-      statusLabel: { zh: "已开源架构与实测报告", en: "Verified Architecture & Stress-Tested" },
+      statusLabel: { zh: "已开源架构与实测报告", en: "Open-Source Showcase & Tested" },
       title: {
         zh: "JewelryCRM AI：珠宝客户咨询异步自动化与逐字证据防幻觉跟进系统",
-        en: "JewelryCRM AI: Idempotent Inquiry Automation & Verbatim-Grounded Follow-Up System"
+        en: "JewelryCRM AI: Idempotent Inquiry Automation & Verbatim-Grounded Follow-Up Workflow"
       },
       role: {
-        zh: "独立系统工程项目 · 支持交互展厅回放与本地实机演示",
-        en: "Independent Systems Engineering · Interactive Showcase & Local Docker Stack"
+        zh: "独立工程项目 · 支持交互展厅回放与本地实机演示",
+        en: "Independent Engineering Project · Interactive Showcase & Local Docker Stack"
       },
       summary: {
         zh: "针对珠宝私域销售咨询分散、人工登记易混淆预算口径（如“两枚对戒总预算”误作单件预算）及弱网重复提交产生脏数据等痛点，基于 n8n、Python、SQLite 与本地 Qwen3 / Ollama 构建「异步幂等收件—逐字原文防幻觉提取—透明意向分层—待审回复草稿与跟进排期」工程闭环。",
@@ -343,8 +343,8 @@ window.PORTFOLIO_DATA = {
         en: "ContentFlow AI: Vision-Fact Isolated Content & 9:16 Short-Video Pipeline"
       },
       role: {
-        zh: "独立系统工程项目 · 多模态防编造与 FFmpeg 合成管线",
-        en: "Independent Systems Engineering · Multimodal Guardrails & FFmpeg Synthesis"
+        zh: "独立工程项目 · 多模态防编造与 FFmpeg 合成管线",
+        en: "Independent Engineering Project · Multimodal Guardrails & FFmpeg Synthesis"
       },
       summary: {
         zh: "解决电商与小红书上新场景中大模型「看图瞎编贵金属纯度/证书/价格」与「广告法极限词违规」的痛点，将多模态可见视觉特征与运营已确认事实（confirmed_facts）严格隔离，结合 Pillow 分镜与 FFmpeg 1 秒内合成标准 1080×1920 竖屏短视频。",
@@ -455,7 +455,7 @@ window.PORTFOLIO_DATA = {
       categories: ["ai"],
       featured: false,
       period: { zh: "2026.11 – 2026.12", en: "Nov 2026 – Dec 2026" },
-      domainTag: { zh: "形式化知识图谱 Agent · 算法可视化", en: "Bounded Proof Agent · Algorithm Visualization" },
+      domainTag: { zh: "知识图谱证明辅助 Agent · 算法可视化", en: "Theorem-Graph Proof Agent · Algorithm Visualization" },
       statusType: "completed",
       statusLabel: { zh: "已开源并上线交互站", en: "Open-Source & Live Demo" },
       title: {
@@ -664,7 +664,7 @@ window.PORTFOLIO_DATA = {
     },
     sectionSubtitle: {
       zh: "针对不同岗位与交流场景整理了三份侧重清晰的最新简历版本，支持浏览器直接预览或一键下载。",
-      en: "Tailored resume editions highlighting Quantitative Research/Dev, AI Systems & Agent Engineering, or a comprehensive overview."
+      en: "Tailored resume editions highlighting Quantitative Research/Dev, AI Application & Agent Engineering, or a comprehensive overview."
     },
     previewLabel: { zh: "在线预览 PDF", en: "Preview PDF" },
     downloadLabel: { zh: "下载简历", en: "Download PDF" },

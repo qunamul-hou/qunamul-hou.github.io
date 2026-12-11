@@ -10,7 +10,7 @@ Personal academic & engineering portfolio of **Qinbo Hou (侯勤博)**, Undergra
 - **All Work (Default):** `https://qunamul-hou.github.io/`
 - **Academic Research (`?track=research`):** Supersonic Aircraft 3D Point-Cloud CFD Prediction, Embodied Robotics VLA, Computational Pathology WSI Multimodal LLMs, and Materials Fatigue RUL Time-Series Modeling.
 - **Quantitative ML (`?track=quant`):** [`CryptoPatternFusion`](https://github.com/qunamul-hou/CryptoPatternFusion) (150,714-curve FinChaPS-1D leakage-controlled benchmark + Binance USDⓈ-M perpetual futures walk-forward & cost-attribution pipeline) and SHU Tulip Investment Club.
-- **AI Systems & Engineering (`?track=ai`):** [`JewelryCRM-AI`](https://github.com/qunamul-hou/JewelryCRM-AI), [`ContentFlow-AI`](https://github.com/qunamul-hou/ContentFlow-AI), [`ATELIER AI Studio`](https://qunamul-hou.github.io/Jewelry-AI-Portfolio/), and [`Elementary Number Theory Proof Agent & 1M Prime Sieve`](https://qunamul-hou.github.io/elementary-number-theory-showcase/).
+- **AI Applications & Workflow Engineering (`?track=ai`):** [`JewelryCRM-AI`](https://github.com/qunamul-hou/JewelryCRM-AI), [`ContentFlow-AI`](https://github.com/qunamul-hou/ContentFlow-AI), [`ATELIER AI Studio`](https://qunamul-hou.github.io/Jewelry-AI-Portfolio/), and [`Elementary Number Theory Proof Agent & 1M Prime Sieve`](https://qunamul-hou.github.io/elementary-number-theory-showcase/).
 - **Ventures & Operations (`?track=venture`):** CNC Machining & Automated 3D Modeling Incubation, Customized Educational Consulting SOP Operations (21 paying clients across a 3-person team).
 
 ## Repository Structure
