@@ -1074,7 +1074,8 @@ button {
   font-size: 13.5px;
   font-weight: 650;
   color: var(--text-primary);
-  word-break: break-all;
+  overflow-wrap: break-word;
+  word-break: normal;
 }
 
 .site-footer {

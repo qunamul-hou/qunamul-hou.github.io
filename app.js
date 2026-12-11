@@ -249,7 +249,7 @@
 
     document.getElementById("projects-grid").innerHTML = visibleProjects
       .map((proj, idx) => {
-        const isFullWidth = proj.id === "crypto-pattern-fusion" && (currentTrack === "all" || idx === 0);
+        const isFullWidth = idx === 0 && visibleProjects.length % 2 === 1;
         const statusClass =
           proj.statusType === "completed"
             ? "status-completed"
