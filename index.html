@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>侯勤博 (Qinbo Hou) · 个人学术与工程主页</title>
+  <meta name="description" content="侯勤博 (Qinbo Hou) — 上海大学计算机科学与技术本科生。聚焦科学机器学习（3D 点云 CFD）、具身智能（VLA）、计算病理（WSI）、量化金融时序建模与可验证 AI 系统工程。" />
+  <meta property="og:title" content="侯勤博 (Qinbo Hou) · Research & Engineering Portfolio" />
+  <meta property="og:description" content="Scientific ML (3D Point Cloud CFD), Embodied AI (VLA), Computational Pathology (WSI), Quantitative Time-Series ML & Verifiable AI Workflows." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://qunamul-hou.github.io/" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient-grid" aria-hidden="true"></div>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-monogram">QH</span>
+        <span class="brand-text">
+          <span class="brand-name">侯勤博 · Qinbo Hou</span>
+          <span class="brand-sub" id="nav-brand-sub">学术 × 量化 × AI 工程</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#showcases" id="nav-showcase">在线交互演示</a>
+        <a href="#work" id="nav-projects">科研与工程矩阵</a>
+        <a href="#education" id="nav-education">教育与技术栈</a>
+        <a href="#resumes" id="nav-resumes">简历下载</a>
+        <a href="#contact" id="nav-contact">联系方式</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="lang-btn" id="lang-toggle" aria-label="Switch Language">EN</button>
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle Theme" title="切换明暗主题">
+          <svg id="theme-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-name">
+      <div class="hero-eyebrow">
+        <span class="eyebrow-dot" aria-hidden="true"></span>
+        <span id="hero-eyebrow">上海大学 · 计算机科学与技术（2024 – 2028 预计）</span>
+      </div>
+
+      <div class="hero-identity">
+        <h1 class="hero-name" id="hero-name">侯勤博</h1>
+        <span class="hero-name-alt" id="hero-name-alt">Qinbo Hou</span>
+        <a href="https://github.com/qunamul-hou" target="_blank" rel="noopener noreferrer" class="hero-handle" id="hero-handle">@qunamul-hou</a>
+      </div>
+
+      <p class="hero-headline" id="hero-headline"></p>
+      <p class="hero-summary" id="hero-summary"></p>
+
+      <div class="focus-callout" id="hero-focus"></div>
+
+      <div class="hero-actions">
+        <a href="#work" class="btn btn-primary" id="cta-primary">浏览科研与工程项目</a>
+        <a href="#resumes" class="btn btn-secondary" id="cta-secondary">下载多版本 PDF 简历</a>
+        <a href="https://github.com/qunamul-hou" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.92.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.39-3.87-1.39-.52-1.33-1.28-1.68-1.28-1.68-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+          </svg>
+          <span id="cta-github">GitHub 主页</span>
+        </a>
+      </div>
+
+      <div class="stats-grid" id="hero-stats"></div>
+    </section>
+
+    <!-- Live Interactive Showcases -->
+    <section id="showcases" class="section" aria-labelledby="showcases-title">
+      <div class="section-header">
+        <h2 class="section-title" id="showcases-title"></h2>
+        <p class="section-subtitle" id="showcases-subtitle"></p>
+      </div>
+      <div class="showcase-grid" id="showcases-grid"></div>
+    </section>
+
+    <!-- Filterable Research & Engineering Matrix -->
+    <section id="work" class="section" aria-labelledby="work-title">
+      <div class="section-header">
+        <h2 class="section-title" id="work-title"></h2>
+        <p class="section-subtitle" id="work-subtitle"></p>
+      </div>
+      <div class="filter-bar" id="filter-bar" role="tablist" aria-label="Domain Filters"></div>
+      <div class="projects-grid" id="projects-grid"></div>
+    </section>
+
+    <!-- Education & Technical Stack -->
+    <section id="education" class="section" aria-labelledby="edu-section-title">
+      <div class="section-header">
+        <h2 class="section-title" id="edu-section-title"></h2>
+      </div>
+      <div class="edu-skills-grid">
+        <div class="panel-card" id="edu-panel"></div>
+        <div class="panel-card">
+          <div class="skills-stack" id="skills-panel"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Multi-Version PDF Resumes -->
+    <section id="resumes" class="section" aria-labelledby="resumes-title">
+      <div class="section-header">
+        <h2 class="section-title" id="resumes-title"></h2>
+        <p class="section-subtitle" id="resumes-subtitle"></p>
+      </div>
+      <div class="cv-grid" id="cv-grid"></div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="section-header">
+        <h2 class="section-title" id="contact-title"></h2>
+        <p class="section-subtitle" id="contact-subtitle"></p>
+      </div>
+      <div class="contact-box" id="contact-box"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer container" id="footer-note"></footer>
+
+  <!-- Project Technical Deep-Dive Modal -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog" id="modal-content"></div>
+  </div>
+
+  <!-- Clipboard Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
